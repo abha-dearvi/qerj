@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-bench/
+bench/last_run.json
+*.bak-*
